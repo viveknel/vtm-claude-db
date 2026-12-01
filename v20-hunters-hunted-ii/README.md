@@ -60,3 +60,21 @@ resolves an open mystery from that book's "Criminals" section). If
 this bundle was provided standalone, those connections are also noted
 in this file's own `book_index.md` under "Cross-cutting themes," for
 reference even without the wider library on hand.
+
+**For the Society of Leopold's expanded mechanics, see
+`../the-inquisition-2nd-edition/`.** This book's Society of Leopold section
+(Chapter Six) is adapted from the classic 1995 sourcebook *The
+Inquisition*. That bundle has the fuller rules this book trims or drops:
+- a 1-10 True Faith scale with saints and miracles;
+- holy-ground ratings;
+- a torture system;
+- all five Theurgy Ways as first written;
+- the Cenaculum (chapter house) Background;
+- Church Knowledges and extra Merits & Flaws;
+- the original relic statistics.
+
+This bundle's `book_index.md` ("Expanded mechanics in
+`the-inquisition-2nd-edition`") lists them. That bundle's
+`the-inquisition-v20-conversion.md` compares the two books' rules for V20
+and V20 Dark Ages play. Note that *The Inquisition*'s database pages run two
+higher than its printed pages, while this book's run one higher.

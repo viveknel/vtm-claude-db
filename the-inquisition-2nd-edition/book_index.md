@@ -588,6 +588,19 @@ as text; the back page includes a Brawling chart).
   successes, p. 68); `v20-core` makes each success aggravated.
 - **Mortal chargen numbers** (6/4/3, 11/7/4, 21 freebies) are the same as
   `dark-ages-inquisitor` and `v20-core`'s mortal/ghoul rules.
+- **Running this book under V20 or V20 Dark Ages:** see this bundle's
+  `the-inquisition-v20-conversion.md`. It compares this book's rules with
+  `v20-core`, `v20-hunters-hunted-ii` and `v20-dark-ages`. Its findings:
+  - True Faith works four different ways across the four books.
+  - HH2 rebuilds two of the five Theurgy Ways and swaps its own Paths in
+    for the other three. The swap fits poorly for Via Ignis.
+  - Three Merits share a name with a V20 Merit but have different rules:
+    Iron Will, Natural Leader, Light Sleeper.
+  - Clear Sighted has three prices.
+  - The top two Relic/Reliquary tiers are swapped between this book and HH2.
+  - The holy-ground system has no V20 equivalent.
+
+  It ends with house rules and an era table for V20 Dark Ages play.
 
 ## Glossary / key terms index
 - **Abbé** — head of a Cenaculum (pp. 10, 25)

@@ -208,6 +208,10 @@ same suspicion other hunters reserve for ghouls — a power gained from
 proximity to the supernatural rather than pure human effort.
 **Key terms/entities:** *numen lumen*; Light of God theory; Numen
 Theorem; Nephilim.
+**See also:** this chapter's True Faith is a 1-5 Path. The classic
+sourcebook this book's Society material comes from,
+`the-inquisition-2nd-edition`, has a 1-10 True Faith with saints and
+miracles, plus a holy-ground system. See "Cross-cutting themes" below.
 
 ## Chapter Five: Storytelling (pp. 88-116)
 **Summary:** The book's Storyteller-facing chapter, restating and
@@ -271,7 +275,10 @@ faction, deliberately left a mystery hook rather than statted).
 extended expansion of the "Witch-Hunters" material that `v20-core`
 only sketches in a few paragraphs (see Cross-cutting themes below).
 
-**The Society of Leopold** (pp. 118-127) is the chapter's centerpiece:
+**The Society of Leopold** (pp. 118-127) is the chapter's centerpiece.
+Much of its text is adapted, often nearly word for word, from the 1995
+sourcebook *The Inquisition* (`the-inquisition-2nd-edition`; see
+Cross-cutting themes). It presents the Society as
 a modern, interfaith-but-Catholic-rooted heir to the historical
 Inquisition, currently under hardline Inquisitor-General **Ingrid
 Bauer** ("the Iron Maiden"), who reinstated torture and opened combat
@@ -429,6 +436,78 @@ supply a beginning (a living, struggling inquisitor) and an end/legacy
 (a martyred founder-saint) for the same figure. If a question concerns
 Leopold specifically, note this connection explicitly rather than
 treating the two books' Leopolds as unrelated coincidences of naming.
+
+A third book now completes the picture. `the-inquisition-2nd-edition`
+(1995) is the source of this book's Society material. It gives Leopold's
+full biography: born 1176, founded his society under Gregory IX in 1231,
+and killed in 1255 by a vampire's human servant (its pp. 15-16, 106-107).
+Its account differs from `dark-ages-inquisitor`'s in places. See
+`library_index.md` for how the three portrayals compare.
+
+### Expanded mechanics in `the-inquisition-2nd-edition`, this chapter's source text
+Chapter Six's Society of Leopold section adapts the classic Second
+Edition sourcebook *The Inquisition* (White Wolf, 1995), indexed in this
+library as `the-inquisition-2nd-edition`. Where this book compresses or
+drops a subsystem, that bundle has the fuller original. Its page numbers
+are its own database pages (printed + 2). The main expansions:
+
+- **True Faith rated 1-10** (its pp. 65-72), against this book's 1-5
+  Path (pp. 84-86). It covers:
+  - blessings, blessed items, faith healing and holy days;
+  - pooled Faith between believers;
+  - Faith as countermagick against mages and as protection from wraith
+    possession;
+  - the "Beatific" at Faith 6+;
+  - a graded miracle menu for Faith 6-10, ending at cleansing the Embrace.
+- **Holy ground** (its pp. 85-88): site ratings of 1-10, sample sites,
+  fallow ground, desecration, and effects on each type of creature. This
+  book has no holy-ground rules.
+- **Torture** (its pp. 73, 83-85):
+  - historical instruments with a damage table;
+  - a Manipulation + Torture vs. Willpower system;
+  - Conscience difficulties for torturers.
+
+  Bauer's torture policy is mentioned here (p. 159), but this book gives no
+  system for it.
+- **Theurgy as first written** (its pp. 62-65): all five Ways, with ritual
+  pricing and the 1523 history of how Theurgy entered the Society.
+  - Via Ignis is holy fire there; this book maps it to Pyrokinesis.
+  - Via Geniorum is graded by the spirit's power.
+  - Via Necromantiae has three ungraded rites.
+  - This book rebuilds Geniorum and Necromantiae (pp. 126-127) and maps
+    the other three Ways onto its own Paths.
+- **The Cenaculum Background and chapter-house rules** (its pp. 58,
+  110-112): five ratings, each with a Faith rating, funding, staff,
+  security and transport, plus a sample Cenaculum. This book's nearest
+  equivalent is the generic Base of Operations (p. 39).
+- **Seven Church Knowledges** (its pp. 56-58): Homiletics, Church History,
+  Church Lore, Inquisition Lore, Rites, Scripture, Supernatural Lore.
+- **Merits & Flaws this book didn't reprint** (its pp. 59-62): Soothing
+  Voice, Symbol Independence, Prophetic Ability, Sorcerous Awareness,
+  Fountain of Life, Natural Leader, mortal versions of Iron Will and Weak
+  Willed, Offensive to Animals, Supernatural Enemy, Dark Heritage,
+  Disreputable Cenacle, Secret Friendship, Light Sleeper (a mortal
+  version), Anachronism.
+- **Relics** (its pp. 88-91):
+  - the Great Reliquary and general relic rules;
+  - the original statistics of the relics reprinted here on pp. 158-159.
+    Several differ, notably the Keys of Leopold, the Crusader's Sword, the
+    Dagger of Thorns and the aspergill;
+  - the Dolorous Nail, which this book omits.
+- **People:**
+  - eight quick NPC stat blocks (its pp. 80-83);
+  - six character templates (its pp. 94-105);
+  - a "Who's Who" with the 1995 versions of Amelio (surnamed Carpaccio
+    there) and Ingrid Bauer (then only Austrian Provincial) (its pp.
+    106-109).
+
+Where the two books give different rules for the same thing (Clear Sighted
+is 6 points there, 3 or 5 here), see
+`the-inquisition-2nd-edition/the-inquisition-v20-conversion.md`. It
+compares both books with `v20-core` and `v20-dark-ages` side by side and
+recommends which version to use at a V20 or V20 Dark Ages table. When the
+two books agree on Society lore, that is one source carried forward, not
+two confirming each other (see `library_index.md`).
 
 ### This book resolves an open mystery from `v20-core`
 `v20-core`'s brief "Criminals" sidebar (Chapter Nine) mentions

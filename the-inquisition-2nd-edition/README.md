@@ -12,9 +12,22 @@ re-reading the original PDF.
   full-text search, for precise fact lookup, exact figures, or quote
   verification. Query it, don't load it in full.
 - **`scripts/query_chunks.py`** — command-line helper for querying the DB.
+- **`the-inquisition-v20-conversion.md`** — a fan conversion guide, not book
+  text. It sets this book's rules beside `v20-core`, `v20-hunters-hunted-ii`
+  and `v20-dark-ages`, covering:
+  - True Faith, Theurgy, Abilities, Backgrounds and Merits & Flaws;
+  - holy ground, torture and relics;
+  - house rules for running the book in a V20 modern-nights chronicle or a
+    V20 Dark Ages one, with a century-by-century table of which parts of the
+    Society exist when.
+
+  For any "how do I use this at a V20 table" question, read it instead of
+  deriving a conversion from scratch. Like
+  `dark-ages-inquisitor-v20-conversion.md`, it is analysis built on top of
+  the books, so quote the books themselves for what they actually say.
 
 Book: *The Inquisition* (WW 2020, © 1995, by James Estes) — 114 pages,
-indexed 2026-11-30.
+indexed 2026-11-30. The conversion guide was added the same day.
 
 Note: this is a **classic Second Edition** *Vampire: The Masquerade*
 sourcebook (1995). It belongs to the same classic modern-nights canon as this

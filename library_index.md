@@ -61,7 +61,9 @@ classic modern-nights canon as the Revised books above, one edition earlier):
   True Faith and miracles, torture, holy ground, relics, Inquisitor templates
   and a "Who's Who." It is the original source text that
   `v20-hunters-hunted-ii` and `v20-core` later adapted for their Society of
-  Leopold), 114 pages
+  Leopold), 114 pages. Its bundle also includes
+  `the-inquisition-v20-conversion.md`, a fan guide to running it under V20
+  or V20 Dark Ages
 
 **V20 line** (continued): two more V20 books join the six above —
 - `v20-tome-of-secrets/` — Tome of Secrets (2016; a direct Kickstarter-
@@ -590,7 +592,7 @@ introducing any divergence — see "Points of agreement" below.
 
 ### The Society of Leopold's source text: The Inquisition (1995)
 `the-inquisition-2nd-edition` is where the modern Society of Leopold comes
-from, not a parallel account of it. Four things follow from that.
+from, not a parallel account of it. Five things follow from that.
 
 **1. The V20 books' Society material does not independently confirm this
 book.** `v20-hunters-hunted-ii`'s Society of Leopold section (its pp.
@@ -688,6 +690,31 @@ disagreement, as with the library's other unresolved threads.
   cleansing a willing vampire of the Embrace, or letting "the Kindred…
   achieve Golconda" (p. 72). It is a mortal-side route to Golconda and
   should be noted in any question about how Golconda can be reached.
+
+**5. Rules for the same things differ, and a conversion guide sorts them
+out.** The V20 books adapted this book's Society material but not all of
+its rules. `the-inquisition-2nd-edition/the-inquisition-v20-conversion.md`
+compares this book with `v20-core`, `v20-hunters-hunted-ii` and
+`v20-dark-ages` subsystem by subsystem. Its main findings:
+- **True Faith works four different ways.** This book runs 1-10, with
+  saints at 6+ and a miracle menu. `v20-core` uses a 1-5 Trait and a
+  7-point Merit. HH2 uses a 1-5 Numina Path, max 1 at start. `v20-dark-ages`
+  uses a free 1-5 trait tied to Road 7 rather than Humanity 9.
+- **HH2 folds Theurgy into its own Paths.** It rebuilds Via Geniorum and Via
+  Necromantiae and maps the other three Ways onto its own Paths. Via Ignis
+  becomes Pyrokinesis, a psychic power.
+- **Three Merits collide with V20 Merits of the same name:** Iron Will,
+  Natural Leader, Light Sleeper. Clear Sighted is priced 6 here and both 3
+  and 5 in HH2.
+- **The Relic/Reliquary Background's top two tiers** are swapped between
+  this book and HH2.
+- **This book's holy-ground and Cenaculum systems** have no V20 equivalent.
+
+The guide also gives a century-by-century table of which parts of the
+Society exist when. It is drawn from this book's history, for V20 Dark Ages
+chronicles from 1242 to the 16th century and later. For a question about
+running this book's rules at a V20 table, read that file rather than
+working it out from scratch.
 
 ### An open mystery resolved: who's behind the American gang wars?
 `v20-core`'s "Criminals" sidebar (Ch. Nine) mentions mysterious
@@ -1445,7 +1472,9 @@ lines together by default.
   the original text that book adapts, and it has material the V20 books
   dropped (the full history from 1231 to 1908, San Michele's, the Florentine
   Decree, the Map of Faith, the Who's Who). Then read
-  `v20-hunters-hunted-ii` for the post-Bauer situation.
+  `v20-hunters-hunted-ii` for the post-Bauer situation. For running its
+  rules at a V20 or V20 Dark Ages table, read
+  `the-inquisition-2nd-edition/the-inquisition-v20-conversion.md`.
 - **Cross-line research** (e.g. "how does the Salubri/Tremere conflict
   differ across every book that covers it?"): read this file's relevant
   synthesis section first, then pull the specific books it names.

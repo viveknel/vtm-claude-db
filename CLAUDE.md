@@ -9,13 +9,14 @@ Anthropic's `book-indexer` skill. Each book was read once from its source PDF
 and turned into a self-contained bundle: a thematic Markdown index plus a
 SQLite full-text-search database of paragraph-level chunks. A top-level
 `library_index.md` synthesizes themes, agreements, and disagreements across
-all 26 books. There is no application code here — this is a research/RAG
+all 30 books. There is no application code here — this is a research/RAG
 corpus, and the only "development" work is querying it, indexing new books
 into it, or maintaining the synthesis layer.
 
-Read `README.md` first — it explains the three game lines/editions this
-library spans (V20, classic Revised Edition, classic Dark Ages) and five
-things to know before treating any claim as consistent across books. Read
+Read `README.md` first — it explains the three product lines (four editions)
+this library spans (V20; classic modern nights, in its Second Edition and
+Revised Edition books; classic Dark Ages) and five things to know before
+treating any claim as consistent across books. Read
 `library_index.md` for the actual cross-book synthesis (themes, points of
 agreement, points of disagreement). Do not re-derive that context; it's
 already written out in those two files.
@@ -44,7 +45,7 @@ and prefix matching (`term*`). FTS5 treats hyphens specially — a literal
 hyphenated term (e.g. `Dur-An-Ki`) can error or return nothing; search a
 distinctive un-hyphenated word instead (e.g. `ashipu`).
 
-Every `query_chunks.py` is an identical copy across all 26 book folders — the
+Every `query_chunks.py` is an identical copy across all 30 book folders — the
 script itself never needs per-book editing.
 
 ## Architecture
@@ -64,7 +65,9 @@ script itself never needs per-book editing.
 Every book folder is fully self-contained and can be copied out and used on
 its own. `dark-ages-inquisitor/` additionally has
 `dark-ages-inquisitor-v20-conversion.md`, a fan analysis of running that
-book's classic-line rules at a V20 table.
+book's classic-line rules at a V20 table. `the-inquisition-2nd-edition/`
+likewise has `the-inquisition-v20-conversion.md`, which covers running that
+1995 book under V20 (with `v20-hunters-hunted-ii`) or V20 Dark Ages.
 
 **Query pattern for answering questions:**
 1. Broad/thematic question about one book → read that book's `book_index.md`
@@ -88,10 +91,11 @@ to `book_chunks.db` for specific rules text.
 ## Editorial conventions to preserve when touching these files
 
 - **Three separate canons, not one continuity**: V20 (2011-2016
-  retrospective), classic Revised Edition (c. 1998-2002 modern-nights
-  clanbooks), and classic Dark Ages (late 1990s/early 2000s). Don't silently
-  merge facts across lines when answering a question or editing the index —
-  note which line a claim comes from.
+  retrospective), classic modern nights (the 1995 Second Edition
+  `the-inquisition-2nd-edition` plus the c. 1998-2002 Revised Edition books),
+  and classic Dark Ages (late 1990s/early 2000s). Don't silently merge facts
+  across lines when answering a question or editing the index — note which
+  line a claim comes from, and within classic modern nights, which edition.
 - **Deliberate in-book unreliability is a feature, not a gap.** Several books
   are narrated by biased in-character voices that contradict each other or
   themselves on purpose (e.g. `secrets-of-thaumaturgy-revised`'s narrator is

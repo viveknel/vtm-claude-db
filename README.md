@@ -49,7 +49,9 @@ lines" section for the full explanation, but briefly:
   (Monsignor Amelio *Carpaccio* becomes *Vittore*) and one promoted
   (Ingrid Bauer goes from Austrian Provincial to Inquisitor General). Its
   bundle's page numbers run two above the printed page numbers, and its
-  template character sheets were transcribed from the dot graphics. See
+  template character sheets were transcribed from the dot graphics. Its
+  bundle also includes `the-inquisition-v20-conversion.md`, a fan guide to
+  running the book in a V20 modern-nights or V20 Dark Ages chronicle. See
   that bundle's README.
 - **Classic Dark Ages** (`clanbook-salubri`, `clanbook-baali`,
   `wind-from-the-east`, `dark-ages-inquisitor`) — the *original*, pre-V20
@@ -220,7 +222,7 @@ blood curse" section.
 
 | Book | Folder | Pages |
 |---|---|---|
-| The Inquisition (1995; Society of Leopold hunters' sourcebook — the original source for V20's Society of Leopold) | `the-inquisition-2nd-edition/` | 114 |
+| The Inquisition (1995; Society of Leopold hunters' sourcebook — the original source for V20's Society of Leopold; bundle also includes a V20 / V20 Dark Ages conversion guide) | `the-inquisition-2nd-edition/` | 114 |
 
 ```
 .
@@ -265,8 +267,10 @@ blood curse" section.
 ├── guide-to-the-sabbat-revised/
 └── the-inquisition-2nd-edition/
     (each of the above folders has the same four items as v20-core/,
-    except dark-ages-inquisitor/, which has a fifth: v20-conversion.md —
-    see that folder's own README.md)
+    except dark-ages-inquisitor/ and the-inquisition-2nd-edition/, which
+    each have a fifth: a V20 conversion guide (dark-ages-inquisitor-
+    v20-conversion.md, the-inquisition-v20-conversion.md) — see each
+    folder's own README.md)
 ```
 
 Every book folder is a complete, self-contained bundle — any one of
