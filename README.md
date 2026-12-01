@@ -1,7 +1,7 @@
 # Vampire: The Masquerade Searchable Library
 
-A searchable index of 29 *Vampire: The Masquerade* sourcebooks, spanning
-three product lines/editions, built so that questions about the setting
+A searchable index of 30 *Vampire: The Masquerade* sourcebooks, spanning
+three product lines (four editions), built so that questions about the setting
 can be answered without re-reading the original PDFs. Each book has its
 own self-contained bundle (thematic index + full-text search database),
 and a top-level synthesis layer ties themes together across all of them.
@@ -40,6 +40,17 @@ lines" section for the full explanation, but briefly:
   than single-clan) book, and this library's primary classic-line source
   for the Sabbat's antitribu clans/bloodlines and seven of V20's eleven
   Paths of Enlightenment.
+- **Classic Second Edition** (`the-inquisition-2nd-edition`) — the same
+  classic modern-nights canon as the Revised books, but one edition
+  earlier (1995). *The Inquisition* is a hunters'-side sourcebook on the
+  Society of Leopold, and it is the **original source** for the Society
+  material in `v20-hunters-hunted-ii` and `v20-core`. Those books reuse
+  much of its text and carry its leaders forward, with one renamed
+  (Monsignor Amelio *Carpaccio* becomes *Vittore*) and one promoted
+  (Ingrid Bauer goes from Austrian Provincial to Inquisitor General). Its
+  bundle's page numbers run two above the printed page numbers, and its
+  template character sheets were transcribed from the dot graphics. See
+  that bundle's README.
 - **Classic Dark Ages** (`clanbook-salubri`, `clanbook-baali`,
   `wind-from-the-east`, `dark-ages-inquisitor`) — the *original*, pre-V20
   Dark Ages product line, also from the late 1990s/early 2000s.
@@ -116,7 +127,13 @@ connections matter:
   inquisitor in `dark-ages-inquisitor` (whose own book leaves his fate
   open). Treat the two as one figure across eras, not a coincidental
   name reuse — see `library_index.md`'s "The modern view from the
-  other side" section.
+  other side" section. A third, earlier portrayal is in
+  `the-inquisition-2nd-edition` (1995), the source this book draws its
+  Society material from. It gives Leopold's full life (1176-1255, killed
+  by a vampire's human servant) but differs from `dark-ages-inquisitor`
+  on his family and on how the secret Inquisition was founded. See
+  `library_index.md`'s "The Society of Leopold's source text" section,
+  which leaves that disagreement open.
 - Its Chapter Six **resolves an open mystery from `v20-core`**: that
   book's brief "Criminals" sidebar mentions unidentified Caitiff
   informants inciting American gang wars against vampire-run crime and
@@ -199,11 +216,17 @@ blood curse" section.
 | Blood Sacrifice: The Thaumaturgy Companion (direct sequel to the above) | `blood-sacrifice-revised/` | 101 |
 | Guide to the Sabbat (sect-wide sourcebook, not a single-clan clanbook) | `guide-to-the-sabbat-revised/` | 226 |
 
+**Classic Second Edition line:**
+
+| Book | Folder | Pages |
+|---|---|---|
+| The Inquisition (1995; Society of Leopold hunters' sourcebook — the original source for V20's Society of Leopold) | `the-inquisition-2nd-edition/` | 114 |
+
 ```
 .
 ├── README.md                ← you are here
 ├── library_index.md          ← cross-book synthesis: editions, themes,
-│                                agreements, and disagreements across all 29 books
+│                                agreements, and disagreements across all 30 books
 ├── scripts/
 │   └── query_library.py      ← search several books' databases at once
 ├── v20-core/
@@ -239,7 +262,8 @@ blood curse" section.
 ├── clanbook-ravnos-revised/
 ├── secrets-of-thaumaturgy-revised/
 ├── blood-sacrifice-revised/
-└── guide-to-the-sabbat-revised/
+├── guide-to-the-sabbat-revised/
+└── the-inquisition-2nd-edition/
     (each of the above folders has the same four items as v20-core/,
     except dark-ages-inquisitor/, which has a fifth: v20-conversion.md —
     see that folder's own README.md)
@@ -276,6 +300,9 @@ python3 scripts/query_library.py clanbook-salubri/book_chunks.db clanbook-tremer
 ```
 ```bash
 python3 scripts/query_library.py dark-ages-inquisitor/book_chunks.db v20-hunters-hunted-ii/book_chunks.db "Leopold"
+```
+```bash
+python3 scripts/query_library.py the-inquisition-2nd-edition/book_chunks.db v20-hunters-hunted-ii/book_chunks.db "Sanbenito"
 ```
 ```bash
 python3 scripts/query_library.py dark-ages-inquisitor/book_chunks.db dark-ages-inquisitor-companion/book_chunks.db "Pale Brother"
@@ -316,8 +343,9 @@ extra packages to install).
   portrayal, the Cappadocians'/Salubri's status as active vs. destroyed
   across timelines, the Tremere's and Salubri's opposing accounts of
   Saulot's diablerie, the Telyavic/Telyavelic Tremere's fate, the
-  Assamite blood curse's status, or the Baali's origin and Nergal's
-  fate), `library_index.md` calls this out
+  Assamite blood curse's status, the Baali's origin and Nergal's
+  fate, or Leopold of Murnau's background and the founding of the secret
+  Inquisition), `library_index.md` calls this out
   explicitly rather than silently picking one version — see its "Points
   of disagreement or tension" section.
 - See "Five things to know before using this library" above before

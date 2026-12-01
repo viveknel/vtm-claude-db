@@ -53,6 +53,16 @@
   antitribu clans and bloodlines, seven Paths of Enlightenment, the
   sect's ritae, and Storyteller/city-building material), 226 pages
 
+**Classic Second Edition** (original, pre-Revised, modern nights, 1995 — same
+classic modern-nights canon as the Revised books above, one edition earlier):
+- `the-inquisition-2nd-edition/` — The Inquisition (WW 2020, 1995; a
+  *hunters'*-side sourcebook on the Society of Leopold — its history from
+  Leopold of Murnau's 1231 founding to 1995, sub-orders and sects, Theurgy,
+  True Faith and miracles, torture, holy ground, relics, Inquisitor templates
+  and a "Who's Who." It is the original source text that
+  `v20-hunters-hunted-ii` and `v20-core` later adapted for their Society of
+  Leopold), 114 pages
+
 **V20 line** (continued): two more V20 books join the six above —
 - `v20-tome-of-secrets/` — Tome of Secrets (2016; a direct Kickstarter-
   funded companion/expansion of `v20-dark-ages`, in the same relationship
@@ -65,7 +75,7 @@
   Infernalism), 172 pages
 
 ## How to use this file
-This file synthesizes themes across all 29 books above. For details on
+This file synthesizes themes across all 30 books above. For details on
 any single book, read that book's own `book_index.md` in its
 subdirectory. For exact quotes/facts, query that book's `book_chunks.db`,
 or use `scripts/query_library.py` to search across several databases at
@@ -73,8 +83,10 @@ once (see usage below).
 
 ## A note on editions and game lines — read this before cross-referencing
 
-This library spans **three distinct editions/product lines** of
-*Vampire: The Masquerade*, and they are not simply the same continuity
+This library spans **three distinct product lines** of
+*Vampire: The Masquerade* (four editions, since the classic modern-nights
+line appears in both its Second and Revised Editions — see item 2), and they
+are not simply the same continuity
 at different dates — they're separate publication lines with their own
 internal consistency, written years apart by different (though
 overlapping) teams. Treat material from different lines as separate
@@ -143,6 +155,20 @@ canons that happen to share cosmology, not as strictly compatible facts.
    explicitly contradicts something here (V20 simply not mentioning a
    detail, e.g. the current regent's identity, is a gap, not a
    contradiction).
+
+   **One earlier, Second Edition book belongs to this same classic
+   modern-nights canon:** `the-inquisition-2nd-edition` (1995), three to
+   seven years older than the Revised books. It cites the second-edition
+   *Vampire* rules, *The Vampire Players Guide* and *Hunters Hunted* rather
+   than any Revised book. Treat it as classic modern-nights canon (the
+   Revised books continue the same metaplot), but note its edition when a
+   detail matters. Like `dark-ages-inquisitor` and `v20-hunters-hunted-ii`,
+   it is written from the hunters' side. Its own introduction says its
+   history is told by a biased Society insider, and its Chapter One is
+   framed as a letter from a condemned Inquisitor to a vampire. It is
+   also the **source text** for V20's Society of Leopold: see "The Society
+   of Leopold's source text" below before treating V20's Society material
+   as independent confirmation of it.
 3. **The classic Dark Ages line** (`clanbook-salubri`, `clanbook-baali`,
    `wind-from-the-east`, `dark-ages-inquisitor`) is the *original*,
    pre-V20 Dark Ages product line, also from the late 1990s/early 2000s.
@@ -517,8 +543,11 @@ the two books' Pale Brother material as one continuous thread, not
 independent creations, when answering a question about him.
 
 ### The modern view from the other side: The Hunters Hunted II, and a direct link to Dark Ages: Inquisitor
-`v20-hunters-hunted-ii` is this library's second (and only modern-nights)
-book narrated from the hunters' side rather than the Kindred's, and it
+`v20-hunters-hunted-ii` is this library's second book narrated from the
+hunters' side rather than the Kindred's (and its only *V20* modern-nights
+one; the classic `the-inquisition-2nd-edition` is the other modern-nights
+hunters' book, and the source of much of this one's Society of Leopold
+material — see the next section), and it
 extends the "view from the other side" pattern established by
 `dark-ages-inquisitor` into the present day — its own Chapter One is
 told entirely as an experienced hunter's in-voice monologue to a
@@ -542,7 +571,12 @@ together, the two books supply a beginning (a living, struggling
 venerated 700+ years later) for the same figure. Treat this as a
 genuine intentional throughline rather than coincidental reuse of a
 name, and prefer citing both books together for any question
-specifically about Leopold.
+specifically about Leopold. A **third, earlier portrayal** now sits in
+`the-inquisition-2nd-edition` (1995), the source `v20-hunters-hunted-ii`
+draws on. It gives Leopold's full life and death (1176-1255) but differs
+from `dark-ages-inquisitor` on his background and on how and under which
+pope the secret Inquisition began — see "Three portrayals of Leopold of
+Murnau" in the next section.
 
 `v20-hunters-hunted-ii` is also **directly and non-contradictorily
 consistent** with `v20-core`'s own brief "Witch-Hunters" sidebar (Ch.
@@ -553,6 +587,107 @@ and opened combat colleges. Unlike the Dark Ages/modern-books
 relationships tracked elsewhere in this file, this is a case of one
 book expanding on another within the *same* sub-pair without
 introducing any divergence — see "Points of agreement" below.
+
+### The Society of Leopold's source text: The Inquisition (1995)
+`the-inquisition-2nd-edition` is where the modern Society of Leopold comes
+from, not a parallel account of it. Four things follow from that.
+
+**1. The V20 books' Society material does not independently confirm this
+book.** `v20-hunters-hunted-ii`'s Society of Leopold section (its pp.
+117-127, 158-159) adapts this 1995 book closely, often near-verbatim. The
+shared material includes:
+- the Testament of Leopold epigraph and the "crusader" theme framing;
+- the Church Orders sidebar and the four official sub-orders (Condotierri
+  in "lances" of three, Gladius Dei, Office of the Censor, Order of Saint
+  Joan);
+- every sect, down to the Sanbenito and Raffaele Renzi's Florentine Heresy;
+- Theurgy as Christianized hedge magic;
+- the Mob Background and the Ecstatic, Ecumenist and Fist of God Merits;
+- the Crusader's Sword, Dagger of Thorns and Keys of Leopold relics.
+
+Where the two books agree on how the Society is organized, that is one
+source carried forward, not two independent ones. What `v20-hunters-hunted-ii`
+adds is the *current situation*: Bauer's regime, the Censors' dominance, the
+standoff with the Order of Saint Joan, the sanctioned "Judas Witches," and
+the Sect of Saint James's 2012 mass "crossing."
+
+**2. The leadership story plays out across sixteen years and two
+editions, with one rename.**
+- *1995 (`the-inquisition-2nd-edition`, pp. 26, 108-109):* the
+  Inquisitor-General is **Monsignor Amelio Carpaccio** (aged 57, in office
+  15 years, kindly, a "strong opponent of the Florentine Heresy").
+  **Ingrid Bauer, "The Iron Maiden"** is only the newly appointed *Austrian
+  Provincial*. She is feared by her own Inquisitors and has **secretly**
+  reopened a Renaissance predecessor's torture chamber.
+- *V20 (`v20-core` Ch. Nine; `v20-hunters-hunted-ii` Ch. Six):* the
+  previous leader is **Monsignor Amelio Vittore**, an opponent of torture
+  now incapacitated by a stroke. **Ingrid Bauer** is Inquisitor General
+  and has **openly reinstated** torture (`v20-hunters-hunted-ii` adds that
+  she had been a Censor).
+
+Read Carpaccio and Vittore as one character under two surnames: same given
+name, title and office, and the same successor. The surname changed between
+lines. When citing, name the line rather than silently picking one. Bauer's
+rise from secret torturer to Inquisitor General is the 1995 book's seed
+paid off in V20.
+
+**3. Three portrayals of Leopold of Murnau.** The three accounts don't fully
+agree:
+- *`the-inquisition-2nd-edition` (1995; pp. 15-16, 106-107):*
+  - born **1176**, "an aged Bavarian Dominican";
+  - among the first Dominicans (1215), sent against the Cathars in 1224;
+  - meets his first vampire, a chained "heretic" woman, in a donjon;
+  - in **1231** asks **Pope Gregory IX**, who authorizes Leopold's own
+    secret society;
+  - killed in **1255** "in broad daylight" by a vampire's human servant,
+    sealed in an iron casket, and later moved to San Michele's in Rome.
+  - No noble family, hereditary gift or fellow founding orders appear.
+- *`dark-ages-inquisitor` (2002) and `dark-ages-inquisitor-companion`
+  (2004):* **Leopold von Murnau**, eldest son of the Count of Murnau, who
+  gave up his inheritance, studied in Bologna and became a canon at Mainz.
+  He belongs to the House of Murnau, whose hereditary "curse" lets members
+  smell supernatural corruption. He is one of several founders of a
+  multi-order secret Inquisition that Cardinal Marzone convened and the
+  pope commissioned under Honorius (DAI pp. 69-73). He is alive, and his
+  fate is open; the Companion adds a murderous kinsman, Wilhelm, hunting
+  him.
+- *`v20-hunters-hunted-ii` (2016):* "Leopold of Murnau," the Testament's
+  author, "killed while fighting" a vampire, remembered in the Keys of
+  Leopold. This follows the 1995 book, its source.
+
+Both lines put **Gregory IX** on the papal throne when Leopold's work takes
+shape. `dark-ages-inquisitor`'s Curia ally of the founders, **Cardinal Ugolino
+dei Conti Segni**, becomes Gregory IX in 1227, and its history is addressed
+to Gregory (DAI pp. 60, 69, 73). What the pope does differs:
+- In the 1995 book, Gregory authorizes *Leopold's own* society in 1231, and
+  the Society has no Inquisitor-General until **Matteo Severus in 1488**.
+- In `dark-ages-inquisitor`, the secret Inquisition already exists under
+  **Cardinal Marzone**, "Inquisitor-General *contra Diabolum*" since 1208,
+  and is recognized under Honorius III. Leopold is one member among
+  several.
+
+The 1995 book's 1255 death is the only explicit death date anywhere in the
+library. It doesn't contradict `dark-ages-inquisitor`, whose Leopold is
+still alive, so it's a possible ending for that open thread, but it comes
+from a different line and edition. Present the founding (Leopold's own
+society vs. one founder within Marzone's existing Inquisition) as an open
+disagreement, as with the library's other unresolved threads.
+
+**4. Smaller cross-line notes:**
+- **Camarilla dating.** This book says "the vampires began to band together
+  and form… the Camarilla" in **1486** (p. 18). `v20-lore-clans` has the
+  Camarilla formally organized in **1435**, with its first Conclave in 1486.
+- **The Masquerade.** This book says outright that "the Inquisition is
+  responsible for the Masquerade itself" (p. 39), which fits the V20
+  books' picture of elders driven into hiding by the inquisitors' fires.
+- **True Faith.** The 7-point cost and the Humanity 9 prerequisite carry
+  into `v20-core`'s True Faith Merit. Damage differs: here a holy symbol
+  pressed to a vampire does *non-aggravated* damage by default (p. 68),
+  while `v20-core` makes each success aggravated.
+- **Golconda through a miracle.** This book's Faith 10 miracles include
+  cleansing a willing vampire of the Embrace, or letting "the Kindred…
+  achieve Golconda" (p. 72). It is a mortal-side route to Golconda and
+  should be noted in any question about how Golconda can be reached.
 
 ### An open mystery resolved: who's behind the American gang wars?
 `v20-core`'s "Criminals" sidebar (Ch. Nine) mentions mysterious
@@ -1074,7 +1209,22 @@ truth"), so every item below is one book's *claim*, not a settled fact; and
   Amelio Vittore's incapacitation, and v20-hunters-hunted-ii's fuller
   treatment (sub-orders, sects, Theurgy) reads as a direct expansion of
   v20-core's sketch rather than a divergent account — see "The modern
-  view from the other side" above.
+  view from the other side" above. Both V20 books take this leadership
+  from **the-inquisition-2nd-edition** (1995), where Bauer is still only
+  Austrian Provincial and the Inquisitor-General is "Amelio *Carpaccio*" —
+  see "The Society of Leopold's source text" above.
+- **The Society of Leopold's structure is stable from 1995 to 2016**: the
+  same four sub-orders, the same sects (including the Sanbenito and
+  Renzi's Florentine Heresy), the same relics and the same Theurgy-as-
+  hedge-magic framing appear in the-inquisition-2nd-edition and
+  v20-hunters-hunted-ii. The later book reuses the earlier one's text
+  rather than confirming it independently.
+- **The mortal hunter character-creation budget is the same across three
+  books and two decades**: the-inquisition-2nd-edition (1995),
+  dark-ages-inquisitor (2002) and v20-core's mortal/ghoul rules (2011) all
+  use Attributes 6/4/3, Abilities 11/7/4 and 21 freebie points. The
+  True Faith Merit's 7-point cost and Humanity 9 prerequisite also carry
+  from the 1995 book into v20-core.
 - **The Tremere founding story survives an unreliable retelling intact**:
   clanbook-tremere-revised's institutional account (Tremere and Goratrix,
   Tzimisce vitae, the resulting war) and secrets-of-thaumaturgy-revised's
@@ -1204,6 +1354,19 @@ truth"), so every item below is one book's *claim*, not a settled fact; and
   vs. Chorazin in `clanbook-assamite-revised` and `v20-lore-clans`). See
   "The Baali across the library" above for the full read; none of it is
   resolved by any single book.
+- **Leopold of Murnau and the founding of the secret Inquisition**: in
+  the-inquisition-2nd-edition (1995), Leopold is a Bavarian Dominican
+  (1176-1255) who founds his own secret society under Gregory IX in 1231
+  and is killed by a vampire's human servant. In dark-ages-inquisitor
+  (2002), he is the Count of Murnau's eldest son, a canon at Mainz with a
+  hereditary gift, and one member of an Inquisition that Cardinal Marzone
+  had already run since 1208. v20-hunters-hunted-ii follows the 1995
+  version. See "The Society of Leopold's source text" above.
+- **The Society's leaders' names and the Camarilla's founding date**:
+  "Amelio Carpaccio" (1995) vs. "Amelio Vittore" (V20) for the same
+  Inquisitor-General. The Camarilla forms in 1486 per
+  the-inquisition-2nd-edition, but was formally organized in 1435, with
+  its first Conclave in 1486, per v20-lore-clans.
 
 ## Chronology / influence
 Reading order for someone new to this whole library: start with
@@ -1276,6 +1439,13 @@ lines together by default.
   Dark Ages, the latter for modern nights. Read them together for the
   Leopold von Murnau throughline (see "The modern view from the other
   side" above); either stands alone for a single-era question.
+  `the-inquisition-2nd-edition` (1995) is the third hunters'-side book and
+  is fully standalone. For anything about the Society of Leopold's history,
+  doctrine, sects or relics, read it *before* `v20-hunters-hunted-ii`: it is
+  the original text that book adapts, and it has material the V20 books
+  dropped (the full history from 1231 to 1908, San Michele's, the Florentine
+  Decree, the Map of Faith, the Who's Who). Then read
+  `v20-hunters-hunted-ii` for the post-Bauer situation.
 - **Cross-line research** (e.g. "how does the Salubri/Tremere conflict
   differ across every book that covers it?"): read this file's relevant
   synthesis section first, then pull the specific books it names.
@@ -1331,6 +1501,12 @@ python3 scripts/query_library.py clanbook-ravnos-revised/book_chunks.db v20-dark
 ```
 ```bash
 python3 scripts/query_library.py dark-ages-inquisitor/book_chunks.db v20-hunters-hunted-ii/book_chunks.db "Leopold"
+```
+```bash
+python3 scripts/query_library.py the-inquisition-2nd-edition/book_chunks.db dark-ages-inquisitor/book_chunks.db v20-hunters-hunted-ii/book_chunks.db "Leopold AND Murnau"
+```
+```bash
+python3 scripts/query_library.py the-inquisition-2nd-edition/book_chunks.db v20-core/book_chunks.db v20-hunters-hunted-ii/book_chunks.db "Bauer"
 ```
 ```bash
 python3 scripts/query_library.py v20-core/book_chunks.db v20-hunters-hunted-ii/book_chunks.db "Kerberos"
